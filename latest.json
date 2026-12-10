@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "1.0.20",
-  "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.20.apk",
-  "sha256": "d2c4cc65bb3f888b338084c343727849b5bb69674912cf1abc0579a2b06b4513",
-  "releaseNotes": "Added OpenStreetMap establishment, address, street, barangay and GPS coordinate search, nearby all-category place discovery, distance measurement and directions."
+  "versionCode": 122,
+  "versionName": "1.0.22",
+  "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.22.apk",
+  "sha256": "283f05476ac714691e3904b6c0c914e0d72a1283bac698a6257a19dc4059b747",
+  "releaseNotes": "Searched establishments, barangays, streets and GPS locations now use a distinct yellow map pin. Find the nearest approved NAP records by distance."
 }
