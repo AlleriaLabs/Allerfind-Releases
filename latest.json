@@ -2,6 +2,6 @@
   "versionCode": 121,
   "versionName": "1.0.21",
   "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.21.apk",
-  "sha256": "4886138fc18e944e62a5fbf49ee1a2b0aad2784b3fede718ab93bbf062869f0d",
+  "sha256": "1f43573bd7d4a13bd5a88a44f32ccd3821b43a3f557d4e9cad10588a7dd56f02",
   "releaseNotes": "Search any mapped establishment, address, street, barangay or GPS coordinate, mark it on the map, then find the nearest approved NAP records by distance."
 }
