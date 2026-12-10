@@ -2,6 +2,6 @@
   "versionCode": 120,
   "versionName": "1.0.20",
   "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.20.apk",
-  "sha256": "e4143c8a75cd9865520b18d7810b5a89a49bc09c7f1029ae6ace036bbfc2fc45",
+  "sha256": "eeba0ab6b9e4a06734ee36233ef2597652453af9b6eeb8c0084d346118023c37",
   "releaseNotes": "Added OpenStreetMap establishment, address, street, barangay and GPS coordinate search, nearby all-category place discovery, distance measurement and directions."
 }
