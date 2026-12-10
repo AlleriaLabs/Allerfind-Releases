@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "1.0.22",
-  "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.22.apk",
-  "sha256": "283f05476ac714691e3904b6c0c914e0d72a1283bac698a6257a19dc4059b747",
-  "releaseNotes": "Searched establishments, barangays, streets and GPS locations now use a distinct yellow map pin. Find the nearest approved NAP records by distance."
+  "versionCode": 121,
+  "versionName": "1.0.21",
+  "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.21.apk",
+  "sha256": "4886138fc18e944e62a5fbf49ee1a2b0aad2784b3fede718ab93bbf062869f0d",
+  "releaseNotes": "Search any mapped establishment, address, street, barangay or GPS coordinate, mark it on the map, then find the nearest approved NAP records by distance."
 }
