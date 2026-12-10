@@ -2,6 +2,6 @@
   "versionCode": 119,
   "versionName": "1.0.18",
   "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.19.apk",
-  "sha256": "f45c71b14ba583c35911497a34b2b24c14f87635eb517fdbf0d6c477c2393f31",
+  "sha256": "b6fa595bee9248fc51cfcaab7ff2847ed11dbc0c84a0cb9df10dfdc42cb7e3be",
   "releaseNotes": "Live server-side NAP ID search fallback for approved records missing from the device cache. Invalid GPS remains non-navigable."
 }
