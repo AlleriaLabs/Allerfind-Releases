@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "1.0.20",
-  "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.20.apk",
-  "sha256": "eeba0ab6b9e4a06734ee36233ef2597652453af9b6eeb8c0084d346118023c37",
-  "releaseNotes": "Added OpenStreetMap establishment, address, street, barangay and GPS coordinate search, nearby all-category place discovery, distance measurement and directions."
+  "versionCode": 121,
+  "versionName": "1.0.21",
+  "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.21.apk",
+  "sha256": "50c08521bd1b2e9e7bac485622349c3111d3ea31a993bfa091bfcf85ab1861a9",
+  "releaseNotes": "Search any mapped establishment, address, street, barangay or GPS coordinate, mark it on the map, then find the nearest approved NAP records by distance."
 }
