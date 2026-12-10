@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "1.0.18",
-  "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.19.apk",
-  "sha256": "2c0aead0dfc73388953b3953cbf3df93ab3518151530a6d3446155c5a69276ee",
-  "releaseNotes": "Live server-side NAP ID search fallback for approved records missing from the device cache. Invalid GPS remains non-navigable."
+  "versionCode": 120,
+  "versionName": "1.0.20",
+  "apkUrl": "https://github.com/AlleriaLabs/Allerfind-Releases/releases/latest/download/allerfind-v1.0.20.apk",
+  "sha256": "93106a8869977246f757d8b503eb978b71d0df7204f543078ce447c76ea8cfb0",
+  "releaseNotes": "Added OpenStreetMap establishment, address, street, barangay and GPS coordinate search, nearby all-category place discovery, distance measurement and directions."
 }
